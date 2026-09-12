@@ -2,7 +2,7 @@
          alt="Waving hand animated gif"
          height="45"
          width="45" />, I'm Vivek Kumar Srivastava</h1> 
-<h3><p align="center"><em>Software Development Engineer at <a href="https://www.emtecinc.com">Emtec Inc.</a><img src="https://media.giphy.com/media/WUlplcMpOCEmTGBtBW/giphy.gif" width="30"> 
+<h3><p align="center"><em>AI Engineer at <a href="https://www.emtecinc.com">EM</a><img src="https://media.giphy.com/media/WUlplcMpOCEmTGBtBW/giphy.gif" width="30"> 
 <!-- </em></p></h3><br>
 ### Liked my Contributions:question::point_right: [Nominate Me for GitHub Stars](https://stars.github.com/nominate/) :star: :sparkles:<br> -->
 
