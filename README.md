@@ -1,5 +1,6 @@
 <h1 align="center">Hi <img src="https://raw.githubusercontent.com/nixin72/nixin72/master/wave.gif" width="38" alt="wave" />, I'm Vivek Kumar Srivastava</h1>
 
+
 <p align="center">
   <a href="https://viveksrivastavasde.github.io/">
     <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&pause=1000&color=36BCF7&center=true&vCenter=true&width=700&lines=Senior+AI+Full-Stack+Engineer;GenAI+%7C+LLMs+%7C+RAG+%7C+AI+Agents;React+%7C+Angular+%7C+Node.js+%7C+Python+%7C+FastAPI;Building+platforms+for+1M%2B+users" alt="Typing SVG" />
